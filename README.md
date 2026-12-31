@@ -1,19 +1,12 @@
 # DoneCheck
 
-Evidence-based pre-delivery checks for software tasks and acceptance criteria.
+DoneCheck is an [Agent Skill](https://agentskills.io) for checking a software
+task before you submit it. It compares each acceptance criterion with evidence
+in your repository.
 
-DoneCheck is an [Agent Skill](https://agentskills.io). Before you hand a task to
-your manager, teacher or teammate, it compares the ticket or assignment with
-your repository and shows, criterion by criterion, what evidence it found.
-
-Passing tests do not mean that a task is finished: they say nothing about the
-requirement nobody tested. DoneCheck looks for those gaps, and it separates
-three situations that are easy to mix up:
-
-- there is evidence that the criterion is met;
-- no evidence was found in the places reviewed;
-- the repository cannot answer the question, for example whether someone
-  approved a deployment.
+Passing tests don't prove requirements they don't cover. The report
+distinguishes criteria with supporting evidence, criteria for which no evidence
+was found in the areas reviewed, and questions the repository cannot answer.
 
 ## Example
 
