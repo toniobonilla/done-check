@@ -36,13 +36,13 @@ Run the command from the root of the project where you want to use the skill.
 **Claude Code** (installs in `.claude/skills/ready-to-handoff`):
 
 ```console
-npx skills add toniobonilla/done-check --skill ready-to-handoff --agent claude-code
+npx skills add toniobonilla/ready-to-handoff --skill ready-to-handoff --agent claude-code
 ```
 
 **Codex** (installs in `.agents/skills/ready-to-handoff`):
 
 ```console
-npx skills add toniobonilla/done-check --skill ready-to-handoff --agent codex
+npx skills add toniobonilla/ready-to-handoff --skill ready-to-handoff --agent codex
 ```
 
 Add `--global` to install it for all your projects. The tool collects usage
@@ -50,10 +50,10 @@ data; add `--no-telemetry` to turn that off.
 
 ### Install from a local copy
 
-Replace `toniobonilla/done-check` with the path to your copy of this repository:
+Replace `toniobonilla/ready-to-handoff` with the path to your copy of this repository:
 
 ```console
-npx skills add ../done-check --skill ready-to-handoff --agent claude-code
+npx skills add ../ready-to-handoff --skill ready-to-handoff --agent claude-code
 ```
 
 Without Node.js, copy the `skills/ready-to-handoff` folder to `.claude/skills/`
