@@ -3,7 +3,13 @@
 Runs from 31 December 2026 on Windows 11, with Python 3.13.2 and `skills` 1.13.1.
 The cases are described in [README.md](README.md).
 
-## Results with the current version
+> **The skill was renamed after these runs.** It was called `done-check` and is
+> now `ready-to-handoff`. Only the `name` field, the main heading and the titles
+> of the report templates changed in `SKILL.md`. This is the only change to the
+> skill that was not followed by a new run: no case has been evaluated with the
+> new name, and the results below belong to the version with the old one.
+
+## Results with the last evaluated version
 
 These runs used the `SKILL.md` whose SHA-256 starts with `a3b27147`.
 
@@ -127,8 +133,20 @@ off and network access blocked:
 | `--agent claude-code --global` | `~/.claude/skills/done-check` |
 | `--agent codex --global` | `~/.agents/skills/done-check` |
 
+The table shows the old name because that is what was installed. After the
+rename, the same four options were checked with `--skill ready-to-handoff`, from
+a local path, in temporary folders, with telemetry off and network connections
+from Node.js blocked. The skill was installed in the same places, in a folder
+called `ready-to-handoff`, and each installed file was identical to the original.
+
+Claude Code 2.1.358 and Codex CLI 0.180.0-alpha.5.1 both list the skill by its
+new name when it is installed in a project. This was checked without sending a
+prompt to a model, so it does not show how the skill behaves when it is used.
+
 ## Not tested
 
+- The evaluation cases with the new name, including whether the skill activates
+  and the calls by name, `/ready-to-handoff` and `$ready-to-handoff`.
 - Installation from GitHub: the repository was private.
 - macOS and Linux.
 - Agents other than Claude Code and Codex, and other versions or models of these

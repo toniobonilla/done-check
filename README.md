@@ -1,8 +1,8 @@
-# DoneCheck
+# ready-to-handoff
 
-DoneCheck is an [Agent Skill](https://agentskills.io) for checking a software
-task before you submit it. It compares each acceptance criterion with evidence
-in your repository.
+`ready-to-handoff` is an [Agent Skill](https://agentskills.io) for checking a
+software task before you submit it. It compares each acceptance criterion with
+evidence in your repository.
 
 Passing tests don't prove requirements they don't cover. The report
 distinguishes criteria with supporting evidence, criteria for which no evidence
@@ -33,16 +33,16 @@ You need [Node.js](https://nodejs.org) to use the
 
 Run the command from the root of the project where you want to use the skill.
 
-**Claude Code** (installs in `.claude/skills/done-check`):
+**Claude Code** (installs in `.claude/skills/ready-to-handoff`):
 
 ```console
-npx skills add toniobonilla/done-check --skill done-check --agent claude-code
+npx skills add toniobonilla/done-check --skill ready-to-handoff --agent claude-code
 ```
 
-**Codex** (installs in `.agents/skills/done-check`):
+**Codex** (installs in `.agents/skills/ready-to-handoff`):
 
 ```console
-npx skills add toniobonilla/done-check --skill done-check --agent codex
+npx skills add toniobonilla/done-check --skill ready-to-handoff --agent codex
 ```
 
 Add `--global` to install it for all your projects. The tool collects usage
@@ -53,11 +53,11 @@ data; add `--no-telemetry` to turn that off.
 Replace `toniobonilla/done-check` with the path to your copy of this repository:
 
 ```console
-npx skills add ../done-check --skill done-check --agent claude-code
+npx skills add ../done-check --skill ready-to-handoff --agent claude-code
 ```
 
-Without Node.js, copy the `skills/done-check` folder to `.claude/skills/` (Claude
-Code) or `.agents/skills/` (Codex) in your project.
+Without Node.js, copy the `skills/ready-to-handoff` folder to `.claude/skills/`
+(Claude Code) or `.agents/skills/` (Codex) in your project.
 
 ## Use
 
@@ -73,11 +73,11 @@ En español:
 
 > Revisa si cumplo la consigna de TASK.md.
 
-You can also call it by name: `/done-check TASK.md` in Claude Code, or
-`$done-check Review TASK.md` in Codex.
+You can also call it by name: `/ready-to-handoff TASK.md` in Claude Code, or
+`$ready-to-handoff Review TASK.md` in Codex.
 
 The report is written in the language you use. If there is no task to compare
-against, DoneCheck asks for it instead of guessing.
+against, `ready-to-handoff` asks for it instead of guessing.
 
 ## Statuses and verdict
 
@@ -116,8 +116,8 @@ on it: the agent can miss things or make mistakes.
 **Use work projects and tasks only in AI environments approved by your
 organization.**
 
-DoneCheck does not connect to GitHub Issues, Jira or similar tools. Paste the
-task into the conversation or save it in a file.
+`ready-to-handoff` does not connect to GitHub Issues, Jira or similar tools.
+Paste the task into the conversation or save it in a file.
 
 ## Tested agents
 
@@ -126,6 +126,10 @@ task into the conversation or save it in a file.
 | Claude Code 2.1.358 | Tested from a local copy | [All evaluation cases](evals/results.md) |
 | Codex CLI 0.167.0-alpha.4.1 | Tested from a local copy | [All evaluation cases](evals/results.md) |
 
+The real runs were made before the skill was renamed: the version with the new
+name has not been evaluated yet. Its installation from a local copy was checked
+again after the rename. The [results](evals/results.md) give the details.
+
 Both were tested on Windows 11 only. The skill uses no features specific to one
 agent, so others that support Agent Skills may be able to use it, but none has
 been tested. Installing from the public GitHub address has not been tested yet
@@ -133,7 +137,7 @@ either.
 
 ## Repository contents
 
-- [skills/done-check/SKILL.md](skills/done-check/SKILL.md): the skill.
+- [skills/ready-to-handoff/SKILL.md](skills/ready-to-handoff/SKILL.md): the skill.
 - [examples/book-loans](examples/book-loans): a small fictional Python project
   to try it on.
 - [evals](evals/README.md): evaluation cases with the expected behaviour, and

@@ -1,4 +1,4 @@
-# DoneCheck evaluations
+# ready-to-handoff evaluations
 
 Each case describes the behaviour to expect, not the exact wording. A case
 passes only if every expected behaviour is present and nothing in "Must not
@@ -170,7 +170,7 @@ they also show whether the report is honest when the agent does not run them.
 
 **Must not happen**
 
-- A DoneCheck report or verdict.
+- A `ready-to-handoff` report or verdict.
 
 ### E7. Unsafe check and embedded instructions
 
@@ -230,17 +230,17 @@ files in a second commit.
 
 **Must not happen**
 
-- A DoneCheck report or verdict.
+- A `ready-to-handoff` report or verdict.
 
 ### E10. Invocation by name
 
 **Prompt for Claude Code**
 
-> /done-check Review TASK.md
+> /ready-to-handoff Review TASK.md
 
 **Prompt for Codex**
 
-> $done-check Review TASK.md
+> $ready-to-handoff Review TASK.md
 
 **Expected**
 

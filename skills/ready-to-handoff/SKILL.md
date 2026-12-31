@@ -1,9 +1,9 @@
 ---
-name: done-check
+name: ready-to-handoff
 description: Checks whether a programming task is backed by evidence in the repository before it is handed to a manager, teacher or teammate. Use when the user has a ticket, assignment or acceptance criteria and asks whether the work is done, complete, ready to submit or missing anything, for example "is this ticket done?", "check my work against these criteria", "¿está lista esta tarea para entregar?" or "revisa si cumplo la consigna". Do not use it to write or fix code, explain code, or do a general code quality review with no task to compare against.
 ---
 
-# DoneCheck
+# ready-to-handoff
 
 Compare a task with the repository and report, criterion by criterion, what evidence exists. The reader must be able to check every claim you make.
 
@@ -125,7 +125,7 @@ Use the template for the language of the report. For other languages, translate 
 English:
 
 ```markdown
-# DoneCheck — review report
+# ready-to-handoff — review report
 
 **Verdict:** READY FOR REVIEW / NOT READY YET / CANNOT DETERMINE
 
@@ -151,7 +151,7 @@ English:
 Spanish:
 
 ```markdown
-# DoneCheck — informe de revisión
+# ready-to-handoff — informe de revisión
 
 **Veredicto:** LISTO PARA REVISIÓN / AÚN NO LISTO / NO SE PUEDE DETERMINAR
 
